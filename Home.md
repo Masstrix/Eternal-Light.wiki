@@ -4,7 +4,9 @@ Welcome to the Eternal Light wiki!
 Eternal Light is a simple plugin that ports the functions of a mod to be a plugin. Allowing players to see the light levels around them making it easy to find spawnable areas quickly.
 
 ## Pages
-**[[Mappings|Mappings]]** and how they work.
+**[[Mappings and how they work|Mappings]]**<br>
+**[Submit a Bug Report or Issue](https://github.com/Masstrix/Eternal-Light/issues/new)**<br>
+**[Spigot Page](https://www.spigotmc.org/resources/eternal-light.50961/)**
 
 ## General Config Help
 The config has been kept simple to understand and lightweight.<br>
